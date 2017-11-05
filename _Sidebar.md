@@ -1,1 +1,1 @@
-[[Setting up Gmail to send from your @jamhacks.ca email]]
+- [[Setting up Gmail to send from your @jamhacks.ca email]]
